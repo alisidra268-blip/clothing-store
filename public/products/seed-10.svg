@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs><pattern id="P" width="46" height="46" patternUnits="userSpaceOnUse">
+      <rect width="46" height="46" fill="#f7f3ee"/>
+      <g fill="#9fb7c9"><circle cx="29" cy="23" r="4"/><circle cx="24.854101966249686" cy="28.706339097770922" r="4"/><circle cx="18.145898033750317" cy="26.52671151375484" r="4"/><circle cx="18.145898033750314" cy="19.47328848624516" r="4"/><circle cx="24.854101966249683" cy="17.293660902229078" r="4"/></g>
+      <circle cx="23" cy="23" r="2.6" fill="#6d8aa3"/>
+      <circle cx="0" cy="0" r="2" fill="#6d8aa3"/><circle cx="46" cy="0" r="2" fill="#6d8aa3"/><circle cx="0" cy="46" r="2" fill="#6d8aa3"/><circle cx="46" cy="46" r="2" fill="#6d8aa3"/>
+    </pattern><pattern id="B" width="20" height="20" patternUnits="userSpaceOnUse">
+    <rect width="20" height="20" fill="#6d8aa3"/><circle cx="10" cy="10" r="4" fill="#9fb7c9"/><circle cx="10" cy="10" r="1.6" fill="#f7f3ee"/>
+  </pattern>
+    <radialGradient id="G" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="#e6e2ea"/><rect width="600" height="800" fill="url(#G)"/>
+  
+    <ellipse cx="300" cy="700" rx="280" ry="16" fill="#000" opacity=".10"/>
+    <rect x="110" y="180" width="380" height="170" rx="26" fill="#8a6a52"/><rect x="130" y="200" width="340" height="130" rx="18" fill="#9c7b61"/>
+    <path d="M90 330H510L566 640H34Z" fill="url(#P)"/>
+    <path d="M34 640H566V690H34Z" fill="url(#P)"/><path d="M34 640H566V690H34Z" fill="#000" opacity=".12"/>
+    <rect x="34" y="640" width="532" height="16" fill="url(#B)"/>
+    <rect x="128" y="300" width="160" height="70" rx="24" fill="#ffffff"/><rect x="312" y="300" width="160" height="70" rx="24" fill="#ffffff"/>
+    <path d="M70 470H530" stroke="#6d8aa3" stroke-width="6"/>
+</svg>

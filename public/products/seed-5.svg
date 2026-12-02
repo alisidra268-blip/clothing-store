@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs><pattern id="P" width="32" height="32" patternUnits="userSpaceOnUse">
+      <rect width="32" height="32" fill="#f4efe4"/>
+      <path d="M8 4c3 3 3 6 0 9c-3-3-3-6 0-9z" fill="#b88a3e"/><path d="M24 20c3 3 3 6 0 9c-3-3-3-6 0-9z" fill="#b88a3e"/>
+    </pattern><pattern id="B" width="20" height="20" patternUnits="userSpaceOnUse">
+    <rect width="20" height="20" fill="#7a5a2a"/><circle cx="10" cy="10" r="4" fill="#b88a3e"/><circle cx="10" cy="10" r="1.6" fill="#f4efe4"/>
+  </pattern>
+    <radialGradient id="G" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="#e7e1d4"/><rect width="600" height="800" fill="url(#G)"/>
+  
+    <ellipse cx="300" cy="690" rx="170" ry="16" fill="#000" opacity=".10"/>
+    
+    <path d="M300 92c0-16 22-16 22-2c0 10-22 14-22 30" fill="none" stroke="#6b5e52" stroke-width="5" stroke-linecap="round"/>
+  <path d="M300 120L210 168M300 120L390 168" stroke="#6b5e52" stroke-width="6" stroke-linecap="round"/>
+    <path d="M252 160Q300 196 348 160L414 176L500 318L462 340L408 250L422 640L178 640L192 250L138 340L100 318L186 176Z" fill="url(#P)"/>
+    <path d="M252 160Q300 196 348 160L414 176L500 318L462 340L408 250L422 640L178 640L192 250L138 340L100 318L186 176Z" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="2"/>
+    <!-- neckline + placket embroidery -->
+    <path d="M252 160Q300 196 348 160" fill="none" stroke="#7a5a2a" stroke-width="10"/>
+    <rect x="290" y="186" width="20" height="120" rx="4" fill="#7a5a2a"/>
+    <circle cx="300" cy="206" r="4" fill="#b88a3e"/><circle cx="300" cy="236" r="4" fill="#b88a3e"/><circle cx="300" cy="266" r="4" fill="#b88a3e"/><circle cx="300" cy="292" r="4" fill="#b88a3e"/>
+    <!-- sleeve cuffs + hem border -->
+    <path d="M462 340L500 318L492 302L454 324Z" fill="url(#B)"/><path d="M138 340L100 318L108 302L146 324Z" fill="url(#B)"/>
+    <rect x="178" y="616" width="244" height="24" fill="url(#B)"/>
+    <path d="M190 640V570M410 640V570" stroke="#000" stroke-opacity=".15" stroke-width="2"/>
+</svg>

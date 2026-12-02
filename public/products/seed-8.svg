@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs><pattern id="P" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#efe8dc"/><path d="M0 10H20" stroke="#000" stroke-opacity=".04"/>
+    </pattern><pattern id="B" width="20" height="20" patternUnits="userSpaceOnUse">
+    <rect width="20" height="20" fill="#b9ab97"/><circle cx="10" cy="10" r="4" fill="#c8754f"/><circle cx="10" cy="10" r="1.6" fill="#efe8dc"/>
+  </pattern>
+    <radialGradient id="G" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="#e9e4dc"/><rect width="600" height="800" fill="url(#G)"/>
+  
+    <ellipse cx="300" cy="690" rx="150" ry="16" fill="#000" opacity=".10"/>
+    <path d="M300 92c0-16 22-16 22-2c0 10-22 14-22 30" fill="none" stroke="#6b5e52" stroke-width="5" stroke-linecap="round"/>
+  <path d="M300 120L210 168M300 120L390 168" stroke="#6b5e52" stroke-width="6" stroke-linecap="round"/>
+    <rect x="196" y="166" width="208" height="34" rx="6" fill="#b9ab97"/>
+    <path d="M196 200L174 676L286 676L300 330L314 676L426 676L404 200Z" fill="url(#P)"/>
+    <path d="M196 200L174 676L286 676L300 330L314 676L426 676L404 200Z" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="2"/>
+    <rect x="174" y="644" width="112" height="32" fill="url(#B)"/><rect x="314" y="644" width="112" height="32" fill="url(#B)"/>
+    <path d="M240 210V640M360 210V640" stroke="#fff" stroke-opacity=".25" stroke-width="3"/>
+</svg>

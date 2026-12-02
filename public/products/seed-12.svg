@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs><pattern id="P" width="60" height="60" patternUnits="userSpaceOnUse">
+      <rect width="60" height="60" fill="#d97b5f"/><rect width="30" height="30" fill="#f2c27c"/><rect x="30" y="30" width="30" height="30" fill="#5f8a7a"/>
+      <path d="M0 30H60M30 0V60" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="4 4"/>
+    </pattern><pattern id="B" width="20" height="20" patternUnits="userSpaceOnUse">
+    <rect width="20" height="20" fill="#5f8a7a"/><circle cx="10" cy="10" r="4" fill="#f2c27c"/><circle cx="10" cy="10" r="1.6" fill="#d97b5f"/>
+  </pattern>
+    <radialGradient id="G" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="#efe0d8"/><rect width="600" height="800" fill="url(#G)"/>
+  
+    <ellipse cx="300" cy="660" rx="240" ry="16" fill="#000" opacity=".10"/>
+    <rect x="100" y="520" width="400" height="118" rx="16" fill="url(#P)"/>
+        <rect x="100" y="612" width="400" height="26" rx="12" fill="#000" opacity=".1"/>
+        <rect x="100" y="520" width="400" height="14" rx="7" fill="#fff" opacity=".2"/><rect x="115" y="400" width="370" height="118" rx="16" fill="url(#P)"/>
+        <rect x="115" y="492" width="370" height="26" rx="12" fill="#000" opacity=".1"/>
+        <rect x="115" y="400" width="370" height="14" rx="7" fill="#fff" opacity=".2"/><rect x="130" y="280" width="340" height="118" rx="16" fill="url(#P)"/>
+        <rect x="130" y="372" width="340" height="26" rx="12" fill="#000" opacity=".1"/>
+        <rect x="130" y="280" width="340" height="14" rx="7" fill="#fff" opacity=".2"/>
+</svg>

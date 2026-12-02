@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs><pattern id="P" width="60" height="60" patternUnits="userSpaceOnUse">
+      <rect width="60" height="60" fill="#a5643f"/><rect width="30" height="30" fill="#7a4a2f"/><rect x="30" y="30" width="30" height="30" fill="#c99a6b"/>
+      <path d="M0 30H60M30 0V60" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="4 4"/>
+    </pattern><pattern id="B" width="20" height="20" patternUnits="userSpaceOnUse">
+    <rect width="20" height="20" fill="#c99a6b"/><circle cx="10" cy="10" r="4" fill="#7a4a2f"/><circle cx="10" cy="10" r="1.6" fill="#a5643f"/>
+  </pattern>
+    <radialGradient id="G" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="#e4dccf"/><rect width="600" height="800" fill="url(#G)"/>
+  
+    <ellipse cx="300" cy="640" rx="230" ry="16" fill="#000" opacity=".10"/>
+    <!-- trouser fabric -->
+    <rect x="110" y="520" width="380" height="104" rx="12" fill="#5a3a26"/>
+    <rect x="110" y="600" width="380" height="24" rx="10" fill="#000" opacity=".08"/>
+    <!-- shirt fabric -->
+    <rect x="96" y="400" width="408" height="126" rx="12" fill="url(#P)"/>
+    <rect x="96" y="502" width="408" height="24" rx="10" fill="#000" opacity=".1"/>
+    <rect x="96" y="400" width="408" height="18" rx="9" fill="#fff" opacity=".18"/>
+    <!-- dupatta -->
+    <g transform="rotate(-4 300 330)">
+      <rect x="120" y="270" width="360" height="118" rx="12" fill="#d8c0a6"/>
+      <rect x="120" y="356" width="360" height="22" fill="url(#B)"/>
+      <rect x="120" y="366" width="360" height="22" rx="10" fill="#000" opacity=".08"/>
+    </g>
+    <!-- embroidered neckline piece -->
+    <g transform="rotate(6 380 250)">
+      <rect x="300" y="180" width="160" height="140" rx="10" fill="#a5643f"/>
+      <path d="M380 196c20 30 20 60 0 96c-20-36-20-66 0-96z" fill="none" stroke="#c99a6b" stroke-width="4"/>
+      <circle cx="380" cy="244" r="12" fill="#7a4a2f"/><circle cx="380" cy="244" r="5" fill="#c99a6b"/>
+      <path d="M358 218q-26 26 0 52" fill="none" stroke="#7a4a2f" stroke-width="3"/><path d="M402 218q26 26 0 52" fill="none" stroke="#7a4a2f" stroke-width="3"/>
+    </g>
+</svg>
